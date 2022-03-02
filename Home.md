@@ -1,5 +1,8 @@
 Welcome to the READCOM_App wiki!
 
+Application walk-through video (pre-release version 0.0.18):
+https://www.youtube.com/watch?v=0vXp5jUf8cU
+
 ## Testing
 
 Try downloading and opening this story for testing:
