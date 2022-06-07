@@ -30,3 +30,7 @@
 * Apple App Store: PLANNED
 
 * Universal (32-bit + 64-bit) APP file (move to Applications folder): see Assets section at [latest release](https://github.com/zoomicon/READCOM_App/releases)
+
+**Linux**
+
+PLANNED
