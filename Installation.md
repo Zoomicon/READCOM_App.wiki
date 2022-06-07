@@ -10,7 +10,7 @@
 
 **Android**
 
-* Google Play Store: https://play.google.com/store/apps/details?id=com.zoomicon.readcom.app
+* Google Play Store: https://play.google.com/store/apps/details?id=com.zoomicon.readcom.app - [![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=com.zoomicon.readcom.app)
 * Amazon AppStore: PLANNED
 * Universal (32-bit + 64-bit) APK file (need to [allow installation](https://www.lifewire.com/install-apk-on-android-4177185)): see Assets section at [latest release](https://github.com/zoomicon/READCOM_App/releases)
 
