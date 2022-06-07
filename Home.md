@@ -1,4 +1,4 @@
-Welcome to the READCOM_App wiki!
+Welcome to the READCOM: Reading Communities App wiki!
 
 Application walk-through video (pre-release version 0.0.18):
 https://www.youtube.com/watch?v=0vXp5jUf8cU
