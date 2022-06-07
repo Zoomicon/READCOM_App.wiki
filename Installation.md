@@ -6,6 +6,7 @@
 
 * Portable (no installation needed) 32-bit/64-bit EXE files: see Assets section at [latest release](https://github.com/zoomicon/READCOM_App/releases)
 
+***
 
 **Android**
 
@@ -17,6 +18,7 @@
 
 * Universal (32-bit + 64-bit) APK file (need to [allow installation](https://www.lifewire.com/install-apk-on-android-4177185)): see Assets section at [latest release](https://github.com/zoomicon/READCOM_App/releases)
 
+***
 
 **iOS**
 
@@ -24,12 +26,15 @@
 
 * 64-bit IPA file (for side-loading): PLANNED
 
+***
 
 **MacOS-X**
 
 * Apple App Store: PLANNED
 
 * Universal (32-bit + 64-bit) APP file (move to Applications folder): see Assets section at [latest release](https://github.com/zoomicon/READCOM_App/releases)
+
+***
 
 **Linux**
 
