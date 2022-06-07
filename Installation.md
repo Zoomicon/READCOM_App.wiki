@@ -10,7 +10,7 @@
 
 **Android**
 
-* Universal (32-bit + 64-bit) APK file (need to [allow installation](https://www.lifewire.com/install-apk-on-android-4177185)): see Assets section at [latest release](https://github.com/zoomicon/READCOM_App
+* Universal (32-bit + 64-bit) APK file (need to [allow installation](https://www.lifewire.com/install-apk-on-android-4177185)): see Assets section at [latest release](https://github.com/zoomicon/READCOM_App/releases)
 * Google Play Store: https://play.google.com/store/apps/details?id=com.zoomicon.readcom.app
 * Amazon AppStore: NOT AVAILABLE YET
 
