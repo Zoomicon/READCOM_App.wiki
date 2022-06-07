@@ -4,7 +4,7 @@
 
 [![Get it from Microsoft](https://getbadgecdn.azureedge.net/images/English_L.png)](https://apps.microsoft.com/store/detail/readcom-reading-communities/9NVM0CHRN7PH)
 
-* 32-bit/64-bit EXE files (no installation needed): see Assets section at [latest release](https://github.com/zoomicon/READCOM_App/releases)
+* Portable (no installation needed) 32-bit/64-bit EXE files: see Assets section at [latest release](https://github.com/zoomicon/READCOM_App/releases)
 
 
 **Android**
