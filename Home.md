@@ -3,6 +3,10 @@ Welcome to the READCOM: Reading Communities App wiki!
 Application walk-through video (showing pre-release version 0.0.18):
 https://www.youtube.com/watch?v=0vXp5jUf8cU
 
+## Installation
+
+See https://github.com/Zoomicon/READCOM_App/wiki/Installation
+
 ## Testing
 
 The default document shown when app first launches (or with New button) contains some links for stories to try, including the Tortoise and the Hare Aesop fable.
