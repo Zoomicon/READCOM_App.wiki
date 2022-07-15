@@ -23,7 +23,7 @@
 
 * Apple App Store: PLANNED
 
-* 64-bit IPA file (for side-loading): PLANNED
+* Try via [TestFlight](https://testflight.apple.com/): PLANNED
 
 ***
 
