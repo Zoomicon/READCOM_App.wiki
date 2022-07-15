@@ -23,7 +23,7 @@
 
 * Apple App Store: PLANNED
 
-* Try via [TestFlight](https://testflight.apple.com/): PLANNED
+* Apple [TestFlight](https://testflight.apple.com/): PLANNED
 
 ***
 
@@ -31,7 +31,7 @@
 
 * Apple App Store: PLANNED
 
-* Try via [TestFlight](https://testflight.apple.com/): PLANNED
+* Apple [TestFlight](https://testflight.apple.com/): PLANNED
 
 * Installer (.PKG) for universal (64-bit Intel and ARM) application binary: see Assets section at [latest release](https://github.com/zoomicon/READCOM_App/releases)
 
