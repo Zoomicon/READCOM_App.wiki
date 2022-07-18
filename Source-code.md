@@ -1,3 +1,5 @@
+To build from source-code, you can clone this Git repository locally.
+
 ## Dependencies
 need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the project the (appropriate for your Delphi version) packages:
 * [TFrameStand](https://getitnow.embarcadero.com/?q=tframestand) 
@@ -6,3 +8,13 @@ need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the pro
 
 ## Subrepositories
 at 3rdPartyLib folder there are some Git subrepositories that you may also need to pull in. If you use a client like TortoiseGit, then right click each of those folders and do a Sync/Pull
+
+## Build
+open the READCOM.groupproj and right-click / build the project
+
+## Open Views in Delphi IDE form designer
+in the project group, right-click and install these packages first
+* Zoomicon.Zooming
+* Zoomicon.Introspection
+* Zoomicon.Manipulation
+* Zoomicon.Text
