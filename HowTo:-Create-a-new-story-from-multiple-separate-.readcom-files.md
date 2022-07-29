@@ -100,4 +100,4 @@ Here's how one can **reconnect individually saved StoryItems into a bigger Story
 
 13)	Then press the Next button at the bottom right of the screen to test/navigate in your story (pressing it multiple times will loop back to the start of the story – if the HomeStoryItem is also a StoryPoint it will go eventually back to it).
 
-14)	There are also interactivity options for each StoryItem in non-Edit mode activated via the toggle buttons on its StoryItemOptions popup. This will be described at a separate guide. Please see https://github.com/zoomicon/READCOM_App/wiki where this guide will also be uploaded and enhanced with more images in the coming days
+14)	There are also interactivity options for each StoryItem in non-Edit mode activated via the toggle buttons on its StoryItemOptions popup. This will be described at a **separate guide.**
