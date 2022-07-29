@@ -1,4 +1,5 @@
 To build from source-code, you can clone this Git repository locally.
+
 If you plan to contribute, then make a fork of this repository (ideally on GitHub so that you can easily do pull requests back to the original one) and then clone your forked repository locally to work on it.
 
 ## Dependencies
