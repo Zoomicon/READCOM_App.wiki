@@ -40,23 +40,23 @@ Here's how one can **reconnect individually saved StoryItems into a bigger Story
 
 5) To insert your .readcom StoryItems (the “pages” you sent) into the ActiveStoryItem (which is currently the RootStoryItem since this is a new Story which contains just one StoryItem), there are various ways (assuming you’re in Edit mode)
 
-    a) One is to open them in another instance of the application and then copy (with CTRL+C or with the Copy button from the Edit sidebar on the right) the item. Then switch to the other instance of the app where you were making the new story and paste (either from the paste button on the Edit sidebar or with CTRL+V). Repeat to place each one into this new Story.  
+    * One is to open them in another instance of the application and then copy (with CTRL+C or with the Copy button from the Edit sidebar on the right) the item. Then switch to the other instance of the app where you were making the new story and paste (either from the paste button on the Edit sidebar or with CTRL+V). Repeat to place each one into this new Story.  
 
-        ![image](https://user-images.githubusercontent.com/3461504/181789821-fd6b6d30-1bc0-4417-a31e-fc07d1b9deae.png)
+    ![image](https://user-images.githubusercontent.com/3461504/181789821-fd6b6d30-1bc0-4417-a31e-fc07d1b9deae.png)
 
-        If you don’t define (with click and drag in Edit mode) and area to paste into then they will be pasted to the center of the ActiveStoryItem (the RootStoryItem in our case). If the appear too big can size them down using the ALT+mousewheel action after moving the mouse cursor over each direct child (they show in solid line boxes)
+    If you don’t define (with click and drag in Edit mode) and area to paste into then they will be pasted to the center of the ActiveStoryItem (the RootStoryItem in our case). If the appear too big can size them down using the ALT+mousewheel action after moving the mouse cursor over each direct child (they show in solid line boxes)
 
-        ![image](https://user-images.githubusercontent.com/3461504/181790066-4716baeb-8b9f-42df-b5df-5d3d1193457b.png)
+    ![image](https://user-images.githubusercontent.com/3461504/181790066-4716baeb-8b9f-42df-b5df-5d3d1193457b.png)
 
-    b) Another way is to use the “+” button at the top-right, at the Edit sidebar.
+    * Another way is to use the “+” button at the top-right, at the Edit sidebar.
 
-        At the file dialog shown you can select multiple files (on Windows can use SHIFT+drag or CTRL+click on each one to select multiple files) to place into the ActiveStoryItem.
+    At the file dialog shown you can select multiple files (on Windows can use SHIFT+drag or CTRL+click on each one to select multiple files) to place into the ActiveStoryItem.
  
-        ![image](https://user-images.githubusercontent.com/3461504/181791158-618d6c96-a312-4561-a20a-de869287ae23.png)
+    ![image](https://user-images.githubusercontent.com/3461504/181791158-618d6c96-a312-4561-a20a-de869287ae23.png)
 
-        If there’s an AreaSelection defined in the ActiveStoryItem, the inserted items will take that size. If not they will be placed to the center of the ActiveStoryItem (if they appear too big you can size them down with ALT+mousewheel by first placing the mouse pointer over them).
+    If there’s an AreaSelection defined in the ActiveStoryItem, the inserted items will take that size. If not they will be placed to the center of the ActiveStoryItem (if they appear too big you can size them down with ALT+mousewheel by first placing the mouse pointer over them).
 
-        If you place multiple items then they will be shown one above the other, you can select each one and resize / move them around to not overlap (note that currently the top one is moved, not the one you clicked – clicking just makes the AreaSelector take the same bounds as the clicked control – plan to fix this soon). 
+    If you place multiple items then they will be shown one above the other, you can select each one and resize / move them around to not overlap (note that currently the top one is moved, not the one you clicked – clicking just makes the AreaSelector take the same bounds as the clicked control – plan to fix this soon). 
 
     6) Arrange the items as you wish by selecting them and moving them around (noting that currently the top one is moved if the selection fully contains more than one items)
 
