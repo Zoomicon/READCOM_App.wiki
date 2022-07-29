@@ -88,17 +88,16 @@ Here's how one can **reconnect individually saved StoryItems into a bigger Story
 
     This will mark the StoryItem as a StoryPoint so that when in non-Edit mode the user can navigate to it using the Previous/Next buttons at the bottom of the screen
 
->     Note: If all buttons are hidden by the user when reading a story / doing an activity, then please tell them to use the sandwitch [the three horizontal lines one] button at the top-left of the screen – it shows/hides all buttons (this is a user interface [UI] provision for adding a gesture-based only navigation mode and also for use with the timer/autoplay mode that is activated with the handwatch icon on the left sidebar and progresses to next StoryPoint every 8sec till the story loops back to its start)
+    > Note: If all buttons are hidden by the user when reading a story / doing an activity, then please tell them to use the sandwitch [the three horizontal lines one] button at the top-left of the screen – it shows/hides all buttons (this is a user interface [UI] provision for adding a gesture-based only navigation mode and also for use with the timer/autoplay mode that is activated with the handwatch icon on the left sidebar and progresses to next StoryPoint every 8sec till the story loops back to its start)
 
-9)	There is also a Home toggle button on the StoryItemOptions popup. That can set a StoryItem to be the HomeStoryItem (there can be only one so that action deselects the Home of whichever StoryItem was alredy such). The HomeStoryItem doesn’t need to be a StoryPoint. In that case it will appear just once at the loading of a Story (.readcom file) and user won’t loop back to it if they press Next button multiple times. Also, if no HomeStoryItem is defined, then the RootStoryItem is set as the HomeStoryItem upon loading of a story.
+9) There is also a Home toggle button on the StoryItemOptions popup. That can set a StoryItem to be the HomeStoryItem (there can be only one so that action deselects the Home of whichever StoryItem was alredy such). The HomeStoryItem doesn’t need to be a StoryPoint. In that case it will appear just once at the loading of a Story (.readcom file) and user won’t loop back to it if they press Next button multiple times. Also, if no HomeStoryItem is defined, then the RootStoryItem is set as the HomeStoryItem upon loading of a story.
 
-10)	Exit Edit mode (depress the yellow Edit mode toggle button on the left sidebar) and test your story
+10) Exit Edit mode (depress the yellow Edit mode toggle button on the left sidebar) and test your story
 
-11)	Use the Save button from the left sidebar to save your story to a .readcom file (this saves the RootStoryItem with all its children)
+11) Use the Save button from the left sidebar to save your story to a .readcom file (this saves the RootStoryItem with all its children)
 
-12)	Use the Load button from the left sidebar to load your saved story and see if all look as expected (it should navigate to the HomeStoryItem fist). 
+12) Use the Load button from the left sidebar to load your saved story and see if all look as expected (it should navigate to the HomeStoryItem fist). 
 
 13)	Then press the Next button at the bottom right of the screen to test/navigate in your story (pressing it multiple times will loop back to the start of the story – if the HomeStoryItem is also a StoryPoint it will go eventually back to it).
 
 14)	There are also interactivity options for each StoryItem in non-Edit mode activated via the toggle buttons on its StoryItemOptions popup. This will be described at a separate guide. Please see https://github.com/zoomicon/READCOM_App/wiki where this guide will also be uploaded and enhanced with more images in the coming days
-
