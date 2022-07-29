@@ -1,10 +1,10 @@
-Seems you either created and saved them one-by-one or used the Save button from the Options popup (which is for the currently Active StoryItem). 
+Suppose you either created and saved some scenes of your story as separate StoryItems one-by-one, or used the Save button from the Options popup (which is for the currently Active StoryItem) to save just them from a bigger story into separate .readcom files.
 
-To save everything (that is save the Root StoryItem [the one showed at the top in the StructureView sidebar]), you can first select it at the StructureView and then Save it from the options popup (the Gear button from the right sidebar in Edit mode )
+> Note: To save everything (that is save the Root StoryItem [the one showed at the top in the StructureView sidebar]), you can first select it at the StructureView and then Save it from the options popup (the Gear button from the right sidebar in Edit mode )
+>
+> Or more easily you can use the Load/Save buttons at the left sidebar which load/save the whole Story (practically that means they save the RootStoryItem, independent of which StoryItem is the ActiveStoryItem at that moment)
 
-Or more easily you can use the Load/Save buttons at the left sidebar which load/save the whole Story (practically that means they save the RootStoryItem, independent of which StoryItem is the ActiveStoryItem at that moment)
-
-Showing a series of steps below on how one can reconnect such individually saved StoryItems into a bigger Story:
+Here's how one can **reconnect individually saved StoryItems into a bigger Story**:
 
 1) Launch the app
 
@@ -50,47 +50,45 @@ Showing a series of steps below on how one can reconnect such individually saved
 
 5b) Another way is to use the “+” button at the top-right, at the Edit sidebar.
 
-At the file dialog shown you can select multiple files (on Windows can use SHIFT+drag or CTRL+click on each one to select multiple files) to place into the ActiveStoryItem.
-
+    At the file dialog shown you can select multiple files (on Windows can use SHIFT+drag or CTRL+click on each one to select multiple files) to place into the ActiveStoryItem.
  
+    ![image](https://user-images.githubusercontent.com/3461504/181791158-618d6c96-a312-4561-a20a-de869287ae23.png)
 
-If there’s an AreaSelection defined in the ActiveStoryItem, the inserted items will take that size. If not they will be placed to the center of the ActiveStoryItem (if they appear too big you can size them down with ALT+mousewheel by first placing the mouse pointer over them).
+    If there’s an AreaSelection defined in the ActiveStoryItem, the inserted items will take that size. If not they will be placed to the center of the ActiveStoryItem (if they appear too big you can size them down with ALT+mousewheel by first placing the mouse pointer over them).
 
-If you place multiple items then they will be shown one above the other, you can select each one and resize / move them around to not overlap (note that currently the top one is moved, not the one you clicked – clicking just makes the AreaSelector take the same bounds as the clicked control – plan to fix this soon). 
+    If you place multiple items then they will be shown one above the other, you can select each one and resize / move them around to not overlap (note that currently the top one is moved, not the one you clicked – clicking just makes the AreaSelector take the same bounds as the clicked control – plan to fix this soon). 
 
-6)	Arrange the items as you wish by selecting them and moving them around (noting that currently the top one is moved if the selection fully contains more than one items)
+    6) Arrange the items as you wish by selecting them and moving them around (noting that currently the top one is moved if the selection fully contains more than one items)
 
+    ![image](https://user-images.githubusercontent.com/3461504/181791257-32a3e80b-290d-4897-8888-088f44d1e51f.png)
+
+    Since the top child StoryITem in an area selection is resized / moved around when you move/resize the AreaSelector, if you want to move other item, you can first do a quick double-click (sometimes needs triple-click) to send clicked item to the back - if it is at the back of the Z-order in its parent, then will bring the child item to the top. You can also change which item is on top by opening the StrucureView from the “diagram-like” button at the left sidebar and if Edit mode has been enabled then you can drag a child item in the structure tree (also known as a scene graph) onto its parent to make it go to the top of the Z-order in its parent (appear over the other children).
+
+    Note that in Edit mode the child items appear translucent, so if you’re not sure which one is on top you can exit Edit mode at anytime with the yellow Edit button on the left sidebar to see how they’ll appear. Note that when exiting Edit mode if the ActiveStoryItem is not a StoryPoint, then its closest ancestor (parent/grandparent item in the structure tree/graph) that is a StoryPoint will be Active. That is because in non-Edit mode the user only navigates among StoryPoints, not among every StoryItem (e.g. a Turtle is usually not a StoryPoint, whereas a background image of a story’s page will usually have been set to be a StoryPoint)
+
+7) Ideally use enough gap between "pages” (StoryItems that will be set to be StoryPoints), esp. if you don’t want parts of them to appear at the side of the current page when the orientation of the user’s screen (landscape/portrait) is different from the orientation of the “page” they view. There is a prompt shown in such case when the Home StoryItem of a Story opened has different orientation that the screen. It goes away by clicking it or rotating your device  (if possible and if the device notifies the app regarding screen rotation event)
+
+    ![image](https://user-images.githubusercontent.com/3461504/181791361-34d26de2-4c9e-4b3d-8a2d-b4060a8645ed.png)
+
+8) To set a StoryItem as a StoryPoint select it first (either using the StructureView on the left or doing CTRL or RIGHT click (note that with that action you can only move among currently ActiveStoryItem and its parent, direct children and siblings). When a StoryItem that is a StoryPoint becomes active the container zooms to it. If it’s not a StoryPoint it zooms to its closest ancestor that is a StoryPoint.
+
+    Note that at the StructureView you can use the small triangular arrows at the left of the item thumbnails to collapse their structure so that you don’t see their children. That makes easier to understand the top-level structure of your story.
+
+    ![image](https://user-images.githubusercontent.com/3461504/181791441-27302c40-b402-4e10-862c-7d4c4b5c9ec6.png)
+
+    Once the appropriate StoryItem that you want to make a StoryPoint (a page in your story) is activated (you see its thumbnail selected in the StructureView and a dashed border around it in the story), then either right click its empty area (but not inside a direct child of it – those are the items shown in single line border), or press the Gear button at the bottom of the Edit sidebar on the right of the screen
+
+    A popup menu (the StoryItemOptions) appears, centered at that StoryItem:
  
-
-Since the top child StoryITem in an area selection is resized / moved around when you move/resize the AreaSelector, if you want to move other item, you can first do a quick double-click (sometimes needs triple-click) to send clicked item to the back - if it is at the back of the Z-order in its parent, then will bring the child item to the top. You can also change which item is on top by opening the StrucureView from the “diagram-like” button at the left sidebar and if Edit mode has been enabled then you can drag a child item in the structure tree (also known as a scene graph) onto its parent to make it go to the top of the Z-order in its parent (appear over the other children).
-
-Note that in Edit mode the child items appear translucent, so if you’re not sure which one is on top you can exit Edit mode at anytime with the yellow Edit button on the left sidebar to see how they’ll appear. Note that when exiting Edit mode if the ActiveStoryItem is not a StoryPoint, then its closest ancestor (parent/grandparent item in the structure tree/graph) that is a StoryPoint will be Active. That is because in non-Edit mode the user only navigates among StoryPoints, not among every StoryItem (e.g. a Turtle is usually not a StoryPoint, whereas a background image of a story’s page will usually have been set to be a StoryPoint)
-
-7)	Ideally use enough gap between "pages” (StoryItems that will be set to be StoryPoints), esp. if you don’t want parts of them to appear at the side of the current page when the orientation of the user’s screen (landscape/portrait) is different from the orientation of the “page” they view. There is a prompt shown in such case when the Home StoryItem of a Story opened has different orientation that the screen. It goes away by clicking it or rotating your device  (if possible and if the device notifies the app regarding screen rotation event)
-
+    ![image](https://user-images.githubusercontent.com/3461504/181791508-55cc04e0-3ebb-4800-bee0-485f958ba37e.png)
+            
+    Then toggle (click to stay pressed if it’s not) the StoryPoint button (2nd from the left)
  
+    ![image](https://user-images.githubusercontent.com/3461504/181791647-9128c043-c59b-4bd3-bf94-4993982f584e.png)
 
+    This will mark the StoryItem as a StoryPoint so that when in non-Edit mode the user can navigate to it using the Previous/Next buttons at the bottom of the screen
 
-8)	To set a StoryItem as a StoryPoint select it first (either using the StructureView on the left or doing CTRL or RIGHT click (note that with that action you can only move among currently ActiveStoryItem and its parent, direct children and siblings). When a StoryItem that is a StoryPoint becomes active the container zooms to it. If it’s not a StoryPoint it zooms to its closest ancestor that is a StoryPoint.
-
-Note that at the StructureView you can use the small triangular arrows at the left of the item thumbnails to collapse their structure so that you don’t see their children. That makes easier to understand the top-level structure of your story.
-
- 
-
-Once the appropriate StoryItem that you want to make a StoryPoint (a page in your story) is activated (you see its thumbnail selected in the StructureView and a dashed border around it in the story), then either right click its empty area (but not inside a direct child of it – those are the items shown in single line border), or press the Gear button at the bottom of the Edit sidebar on the right of the screen
-
-A popup menu (the StoryItemOptions) appears, centered at that StoryItem:
-
- 
-
-                
-Then toggle (click to stay pressed if it’s not) the StoryPoint button (2nd from the left)
-
- 
-
-This will mark the StoryItem as a StoryPoint so that when in non-Edit mode the user can navigate to it using the Previous/Next buttons at the bottom of the screen
-
-Note: If all buttons are hidden by the user when reading a story / doing an activity, then please tell them to use the sandwitch [the three horizontal lines one] button at the top-left of the screen – it shows/hides all buttons (this is a user interface [UI] provision for adding a gesture-based only navigation mode and also for use with the timer/autoplay mode that is activated with the handwatch icon on the left sidebar and progresses to next StoryPoint every 8sec till the story loops back to its start)
+>     Note: If all buttons are hidden by the user when reading a story / doing an activity, then please tell them to use the sandwitch [the three horizontal lines one] button at the top-left of the screen – it shows/hides all buttons (this is a user interface [UI] provision for adding a gesture-based only navigation mode and also for use with the timer/autoplay mode that is activated with the handwatch icon on the left sidebar and progresses to next StoryPoint every 8sec till the story loops back to its start)
 
 9)	There is also a Home toggle button on the StoryItemOptions popup. That can set a StoryItem to be the HomeStoryItem (there can be only one so that action deselects the Home of whichever StoryItem was alredy such). The HomeStoryItem doesn’t need to be a StoryPoint. In that case it will appear just once at the loading of a Story (.readcom file) and user won’t loop back to it if they press Next button multiple times. Also, if no HomeStoryItem is defined, then the RootStoryItem is set as the HomeStoryItem upon loading of a story.
 
