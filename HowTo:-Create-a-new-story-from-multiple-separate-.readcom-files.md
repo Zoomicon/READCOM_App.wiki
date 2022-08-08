@@ -64,7 +64,7 @@ Here's how one can **reconnect individually saved StoryItems into a bigger Story
  
     If you place multiple items then they will be shown one above the other, you can select each one and resize / move them around to not overlap (note that currently the top one is moved, not the one you clicked – clicking just makes the AreaSelector take the same bounds as the clicked control – plan to fix this soon). 
 
-    6) Arrange the items as you wish by selecting them and moving them around (noting that currently the top one is moved if the selection fully contains more than one items)
+6) Arrange the items as you wish by selecting them and moving them around (noting that currently the top one is moved if the selection fully contains more than one items)
 
     ![image](https://user-images.githubusercontent.com/3461504/181791257-32a3e80b-290d-4897-8888-088f44d1e51f.png)
 
