@@ -56,6 +56,12 @@ Here's how one can **reconnect individually saved StoryItems into a bigger Story
 
     If there’s an AreaSelection defined in the ActiveStoryItem, the inserted items will take that size. If not they will be placed to the center of the ActiveStoryItem (if they appear too big you can size them down with ALT+mousewheel by first placing the mouse pointer over them).
 
+    * A third way of inserting multiple items is to drag-drop them onto the ActiveStoryItem in Edit mode. You can drag-drop any file (e.g. PNG, JPEG bitmaps and SVG vector images) the app supports (including .readcom ones to insert stories/templates inside other stories)
+    
+    ![image](https://user-images.githubusercontent.com/3461504/183531042-b55f3883-d73f-4145-8318-9d4a13d1b247.png)
+
+    e.g. here I’m dropping Autumn.readcom from Gallery/Assets/Images/Seasons into a story/activity found at Gallery/el/3-6/Seasons.el.readcom 
+ 
     If you place multiple items then they will be shown one above the other, you can select each one and resize / move them around to not overlap (note that currently the top one is moved, not the one you clicked – clicking just makes the AreaSelector take the same bounds as the clicked control – plan to fix this soon). 
 
     6) Arrange the items as you wish by selecting them and moving them around (noting that currently the top one is moved if the selection fully contains more than one items)
