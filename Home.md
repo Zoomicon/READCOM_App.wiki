@@ -1,5 +1,9 @@
 Welcome to the READCOM: Reading Communities App wiki!
 
+The READ-COM project is about improving the Reading habits at home and at school, so that all the children could have the same opportunities in the future.
+
+Its Reading Communities app is about reading, interacting with, editing / remixing, and authoring shareable Stories.
+
 Application walk-through video (showing pre-release version 0.0.18):
 https://www.youtube.com/watch?v=0vXp5jUf8cU
 
