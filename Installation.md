@@ -23,7 +23,7 @@
 
 * Apple App Store: PLANNED
 
-* Apple [TestFlight](https://testflight.apple.com/): PLANNED
+* Apple [TestFlight](https://testflight.apple.com/): Open the link https://testflight.apple.com/join/8NaYE4hc on your iPhone, iPad, or Mac after you install the [TestFlight app](https://apps.apple.com/us/app/testflight/id899247664)
 
 ***
 
