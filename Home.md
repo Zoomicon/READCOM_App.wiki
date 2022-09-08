@@ -10,6 +10,7 @@ https://www.youtube.com/watch?v=0vXp5jUf8cU
 ## Installation
 
 See https://github.com/Zoomicon/READCOM_App/wiki/Installation
+
 (also available: latest internal [debug build](https://github.com/Zoomicon/READCOM_App/tree/master/App/Win32/Debug) for Windows 32-bit)
 
 ## Testing
