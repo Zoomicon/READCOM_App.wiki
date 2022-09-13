@@ -4,7 +4,7 @@ The READ-COM project is about improving the Reading habits at home and at school
 
 Its Reading Communities app is about reading, interacting with, editing / remixing, and authoring shareable Stories.
 
-Application walk-through video (showing pre-release version 0.0.18):
+Can read about the [Concepts] used and watch a walk-through video of the Application (showing pre-release version 0.0.18):
 https://www.youtube.com/watch?v=0vXp5jUf8cU
 
 ## Installation
