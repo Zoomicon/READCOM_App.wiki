@@ -1,0 +1,13 @@
+Initial Design: https://prezi.com/view/a1tJgWgr4pUiLwyM4eiP/
+
+Current Implementation:
+
+A **Story** is comprised of multiple **StoryItem** objects.
+
+The **RootStoryItem** contains everything, with each StoryItem potentially containing other StoryItems in a parent-child relationship, forming a conceptual (inverse) tree structure. StoryItems are ordered inside their **ParentStoryItem**, with the ones closer to their parent appearing visually under other siblings if their bounds overlap.
+
+A parent-child relationship means that the lifetime (its additon to and removal from a Story) and the visual position of a StoryItem depends on its parent, thus multiple StoryItems can be loaded or saved (stored) from/to a .readcom file by acting on their parent (or grandparent or grand-grand-parent etc.) item and can be moved and resized all together by manipulating an ancestor StoryItem.
+
+The is only one **ActiveStoryItem** at any time. When in **Edit mode**, edit operations (like Cut/Copy/Paste) act on the ActiveStoryItem. When in **non-Edit mode** user actions are confined to the children of the ActiveStoryItem.
+
+A StoryItem can be set to be a **StoryPoint**. In non-Edit mode user can any navigate among (activate) StoryPoints.
