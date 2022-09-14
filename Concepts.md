@@ -16,7 +16,7 @@ A StoryItem can be set to be a **StoryPoint**.
 In non-Edit mode the user can only navigate among (activate) StoryPoints.
 Upon activation of StoryItem that is a StoryPoint, the display gets zoomed to the bounds of that StoryPoint.
 
-There exist different kinds of StoryItems, like ImageStoryItem, TextStoryItem and AudioStoryItem. 
+There exist different kinds of StoryItems:
 * An ImageStoryItem can be used to group other StoryItems and to (optionally) display a background image (either a bitmap - JPEG or PNG - or a vector - SVG - one) underneath.
 * A TextStoryItem can display text (with word-wrap and autosizing to fit) with a specific style and alignment.
 * An AudioStoryItem is only visible in Edit mode as an icon and in non-Edit mode is hidden but audible.
