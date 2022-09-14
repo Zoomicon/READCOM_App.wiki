@@ -10,7 +10,7 @@ A parent-child relationship means that the lifetime (its additon to and removal 
 Multiple StoryItems can be loaded or saved (stored) from/to a .readcom file by acting on their parent (or grandparent or grand-grand-parent etc.) item and can be moved and resized all together by manipulating an ancestor StoryItem.
 
 The is only one **ActiveStoryItem** at any time.
-In "**Edit mode** it appears with a dashed-line border. **Edit Actions** (like Cut/Copy/Paste) act on the ActiveStoryItem. When in **non-Edit mode** user actions are confined to the children of the ActiveStoryItem.
+In **Edit mode** it appears with a dashed-line border. **Edit Actions** (like Cut/Copy/Paste) act on the ActiveStoryItem. When in **non-Edit mode** user actions are confined to the children of the ActiveStoryItem.
 
 A StoryItem can be set to be a **StoryPoint**.
 In non-Edit mode the user can only navigate among (activate) StoryPoints.
