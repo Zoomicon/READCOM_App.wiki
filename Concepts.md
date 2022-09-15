@@ -22,3 +22,4 @@ There exist different kinds of StoryItems:
 * An AudioStoryItem is only visible in Edit mode as an icon and in non-Edit mode is hidden but audible.
 
 Parameters of a StoryItem can be edited via a StoryItemOptions popup panel, with common options shared by all StoryItem types and each type having in addition its own specific options (e.g. ImageStoryItemOptions and TextStoryItemOptions).
+From the StoryItemOptions popup a StoryItem and its children (a subtree of the story) can be loaded (replaced) and stored as a template to a .readcom file for reuse.
