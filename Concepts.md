@@ -21,6 +21,15 @@ There exist different kinds of StoryItems:
 * A TextStoryItem can display text (with word-wrap and autosizing to fit) with a specific style and alignment.
 * An AudioStoryItem is only visible in Edit mode as an icon and in non-Edit mode is hidden but audible.
 
-Parameters of a StoryItem can be edited via a StoryItemOptions popup panel, with common options shared by all StoryItem types and each type having in addition its own specific options (e.g. ImageStoryItemOptions and TextStoryItemOptions).
+Parameters of a StoryItem can be edited via a StoryItemOptions popup panel, with common options shared by all StoryItem types. 
+•	Can set a StoryItem as the HomeStoryItem (the first StoryItem zoomed to on Story Loading), 
+•	Can set as a StoryPoint (note that HomeStoryItem is optionally a StoryPoint, if it’s not it’s only shown once, e.g. for instructions and not shown again if user loops the Story after reaching its ending StoryPoint). 
+•	Can set as a Snapping container, centering any item that is dropped on it
+•	Can set as an Unanchored (Moveable) item. All StoryItems are anchored by default.
+•	Can set a Tag, used to match Moveables to Anchored (Target) StoryItems when they share the same Tag. To proceed to next StoryPoint one has to match Tagged Moveable StoryItems to their Anchored/Target counterparts.
+•	Can set an Action URL that allows navigating to a webpage in the system’s default browser, or loading a remote story (if URL string ends in “.readcom”).
+•	Can load (replace) a StoryItem and its children (a subtree of the story) or store it as a template to a .readcom file for reuse.
 
-From the StoryItemOptions popup a StoryItem and its children (a subtree of the story) can be loaded (replaced) and stored as a template to a .readcom file for reuse.
+Each StoryItem type has in addition its own specific options:
+•	ImageStoryItemOptions allows capturing an image (currently only on mobile platforms) 
+•	TextStoryItemOptions allows one to align the text (leading/center/trailing) and to set Bold/Italic/Underline/Strikeout font style.
