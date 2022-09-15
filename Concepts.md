@@ -20,3 +20,5 @@ There exist different kinds of StoryItems:
 * An ImageStoryItem can be used to group other StoryItems and to (optionally) display a background image (either a bitmap - JPEG or PNG - or a vector - SVG - one) underneath.
 * A TextStoryItem can display text (with word-wrap and autosizing to fit) with a specific style and alignment.
 * An AudioStoryItem is only visible in Edit mode as an icon and in non-Edit mode is hidden but audible.
+
+Parameters of a StoryItem can be edited via a StoryItemOptions popup panel, with common options shared by all StoryItem types and each type having in addition its own specific options (e.g. ImageStoryItemOptions and TextStoryItemOptions).
