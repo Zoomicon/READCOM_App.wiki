@@ -33,3 +33,5 @@ Parameters of a StoryItem can be edited via a StoryItemOptions popup panel, with
 Each StoryItem type has in addition its own specific options:
 * ImageStoryItemOptions allows capturing an image (currently only on mobile platforms)
 * TextStoryItemOptions allows one to align the text (leading/center/trailing) and to set Bold/Italic/Underline/Strikeout font style
+
+Other actions a user can do is to hide all buttons (using the top-left “sandwich” button), to change theme (light/dark), to autoplay the Story using a Timer (currently progresses to Next StoryPoint every 8sec) and to see more information, credits and help (pointing to the app’s wiki) from the About box.
