@@ -2,7 +2,7 @@
 
 Currently available on [Google Play Store](https://play.google.com/store/apps/details?id=com.zoomicon.readcom.app) and as [.APK](https://github.com/Zoomicon/READCOM_App/releases) for [sideloading](https://www.lifewire.com/install-apk-on-android-4177185).
 
-Ideally should also test on [Kindle Fire tablets](https://www.amazon.com/Amazon-Fire-Tablet-Family/b?ie=UTF8&node=6669703011)
+Seeking testers with [Kindle Fire tablets](https://www.amazon.com/Amazon-Fire-Tablet-Family/b?ie=UTF8&node=6669703011) devices
 
 * Amazon AppStore: Submitted
 
