@@ -10,7 +10,7 @@ Currently available via Apple TestFlight at https://testflight.apple.com/join/8N
 
 **Mac OS-X**
 
-Currently available as standalone installer
+Currently available as [standalone installer](https://github.com/Zoomicon/READCOM_App/wiki/Installation) for Mac OS-X
 
 * Apple App Store: Under consideration, via Apple [TestFlight](https://testflight.apple.com/) first
 
