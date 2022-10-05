@@ -9,7 +9,15 @@ https://www.youtube.com/watch?v=0vXp5jUf8cU
 
 ## Installation
 
-See https://github.com/Zoomicon/READCOM_App/wiki/Installation (Windows classic executable and Windows Store app, Installer for MacOS-X, Android app for sideloading and on Google Play Store, iOS app on Apple TestFlight)
+The READ-COM app is available in the following formats:
+* Windows executable (.exe)
+* Windows Store app
+* MacOS-X installer (.pkg)
+* Android app on Google Play Store
+* Android app for sideloading (.apk)
+* iOS app on Apple TestFlight
+
+See https://github.com/Zoomicon/READCOM_App/wiki/Installation
 
 * Also available: latest internal [debug build](https://github.com/Zoomicon/READCOM_App/tree/master/App/Win32/Debug) for Windows 32-bit)
 * More distribution channels in proress or [considered](https://github.com/Zoomicon/READCOM_App/wiki/Future-distribution-channels-(in-progress-and-under-consideration)) for the future
