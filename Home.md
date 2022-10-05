@@ -9,7 +9,7 @@ https://www.youtube.com/watch?v=0vXp5jUf8cU
 
 ## Installation
 
-The READ-COM app is available in the following formats:
+The READ-COM app is available for Windows, MacOS-X, Android and iOS operating systems, in the following formats:
 * Windows executable (.exe)
 * Windows Store app
 * MacOS-X installer (.pkg)
