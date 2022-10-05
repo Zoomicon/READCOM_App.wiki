@@ -12,8 +12,8 @@ Currently available via Apple TestFlight at https://testflight.apple.com/join/8N
 
 Currently available as standalone installer
 
-* Apple App Store: UNDER CONSIDERATION, AFTER Apple [TestFlight](https://testflight.apple.com/)
+* Apple App Store: Under consideration, via Apple [TestFlight](https://testflight.apple.com/) first
 
 **Linux**
 
-UNDER CONSIDERATION (NEEDS [DELPHI ENTERPRISE EDITION](https://docwiki.embarcadero.com/RADStudio/Sydney/en/Linux_Application_Development) AND [FMXLINUX](https://www.fmxlinux.com/))
+Under consideration (Needs [Delphi Enterprise](https://docwiki.embarcadero.com/RADStudio/Sydney/en/Linux_Application_Development) and [FMXLINUX](https://www.fmxlinux.com/))
