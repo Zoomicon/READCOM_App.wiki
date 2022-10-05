@@ -6,6 +6,8 @@ Ideally should also test on [Kindle Fire tablets](https://www.amazon.com/Amazon-
 
 * Amazon AppStore: Submitted
 
+Note: Can find the .APK for sideloading on various online sites (e.g. https://apkcombo.com/read-com-reading-communities/com.zoomicon.readcom.app/), but for security reasons please prefer our official version from the Assets section at the [latest release](https://github.com/Zoomicon/READCOM_App/releases)
+
 **iOS**
 
 Currently available via Apple TestFlight at https://testflight.apple.com/join/8NaYE4hc
