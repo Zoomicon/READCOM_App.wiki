@@ -1,5 +1,8 @@
 **Android**
 
+Currently available on Google PlayStore and as .APK for sideloading.
+Ideally should test on [Kindle Fire tablets](https://www.amazon.com/Amazon-Fire-Tablet-Family/b?ie=UTF8&node=6669703011))
+
 * Amazon AppStore: Submitted
 
 **iOS**
