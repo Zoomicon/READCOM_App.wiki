@@ -1,6 +1,6 @@
 **Android**
 
-* Amazon AppStore: SUBMITTED
+* Amazon AppStore: Submitted
 
 **iOS**
 
