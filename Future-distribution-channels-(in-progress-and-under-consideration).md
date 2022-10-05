@@ -6,7 +6,7 @@ Seeking testers with [Kindle Fire tablets](https://www.amazon.com/Amazon-Fire-Ta
 
 * Amazon AppStore: Submitted
 
-Note: Can find the Android app's .APK for sideloading on various online sites (e.g. https://apkcombo.com/read-com-reading-communities/com.zoomicon.readcom.app/), but for security reasons please prefer our official version from the Assets section at the [latest release](https://github.com/Zoomicon/READCOM_App/releases)
+Note: Can find the Android app's .APK for sideloading on various online sites (e.g. https://apkcombo.com/read-com-reading-communities/com.zoomicon.readcom.app/), but for security reasons please prefer our official version from the Assets section at the [latest release](https://github.com/Zoomicon/READCOM_App/releases), or even better the one on Google Play Store
 
 **iOS**
 
