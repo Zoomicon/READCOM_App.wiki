@@ -12,7 +12,7 @@ need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the pro
 at 3rdPartyLib folder there are some Git subrepositories that you may also need to pull in. If you use a client like TortoiseGit, then right click each of those folders and do a Sync/Pull
 
 ## Reusable libraries moved to separate repositories
-need to download and build these separately
+need to download and build these separately:
 * [Zoomicon.Generics.Delphi](https://github.com/Zoomicon/Zoomicon.Generics.Delphi)
 
 ## Build
