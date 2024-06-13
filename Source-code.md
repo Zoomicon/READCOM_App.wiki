@@ -14,6 +14,7 @@ at 3rdPartyLib folder there are some Git subrepositories that you may also need 
 ## Reusable libraries moved to separate repositories
 need to download and build these separately:
 * [Zoomicon.Generics.Delphi](https://github.com/Zoomicon/Zoomicon.Generics.Delphi)
+* [Zoomicon.Cache.Delphi](https://github.com/Zoomicon/Zoomicon.Cache.Delphi)
 
 ## Build
 open the READCOM.groupproj and right-click / build the project
