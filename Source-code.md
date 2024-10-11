@@ -3,10 +3,18 @@ To build from source-code, you can clone this Git repository locally.
 If you plan to contribute, then make a fork of this repository (ideally on GitHub so that you can easily do pull requests back to the original one) and then clone your forked repository locally to work on it.
 
 ## Dependencies
+
+### GetIt Packages
 need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the project the (appropriate for your Delphi version) packages:
 * [TFrameStand](https://getitnow.embarcadero.com/?q=tframestand) 
 * [SVGIconImageList](https://getitnow.embarcadero.com/?q=SVGIconImageList)
 * [CodeSite Express](https://getitnow.embarcadero.com/?q=CodeSite)
+
+### Boss Packages
+need to install via "Boss" package manager (you can use "Boss-Experts" from GetIt to see a UI for it in the IDE)
+* Zoomicon.Generics
+* Zoomicon.Cache
+see [boss.json](https://github.com/Zoomicon/READCOM_App/blob/master/boss.json)
 
 ## Subrepositories
 at 3rdPartyLib folder there are some Git subrepositories that you may also need to pull in. If you use a client like TortoiseGit, then right click each of those folders and do a Sync/Pull
