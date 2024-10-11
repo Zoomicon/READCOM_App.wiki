@@ -6,12 +6,12 @@ If you plan to contribute, then make a fork of this repository (ideally on GitHu
 
 ### GetIt Packages
 need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the project the (appropriate for your Delphi version) packages:
-* [TFrameStand](https://getitnow.embarcadero.com/?q=tframestand) 
-* [SVGIconImageList](https://getitnow.embarcadero.com/?q=SVGIconImageList)
-* [CodeSite Express](https://getitnow.embarcadero.com/?q=CodeSite)
+* [TFrameStand](https://getitnow.embarcadero.com/tframestand) 
+* [SVGIconImageList](https://getitnow.embarcadero.com/SVGIconImageList)
+* [CodeSite Express](https://getitnow.embarcadero.com/CodeSite)
 
 ### Boss Packages
-need to install via [Boss Package Manager](https://github.com/HashLoad/boss/releases/latest) (you can use "Boss-Experts" from GetIt to see a UI for it in the IDE)
+need to install via [Boss Package Manager](https://github.com/HashLoad/boss/releases/latest) (you can use [Boss-Experts](https://getitnow.embarcadero.com/boss-experts/) from GetIt to see a UI for it in the IDE)
 * Zoomicon.Generics
 * Zoomicon.Cache
 
