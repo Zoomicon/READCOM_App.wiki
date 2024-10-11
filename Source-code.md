@@ -11,7 +11,7 @@ need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the pro
 * [CodeSite Express](https://getitnow.embarcadero.com/?q=CodeSite)
 
 ### Boss Packages
-need to install via "Boss" package manager (you can use "Boss-Experts" from GetIt to see a UI for it in the IDE)
+need to install via [Boss Package Manager](https://github.com/HashLoad/boss/releases/latest) (you can use "Boss-Experts" from GetIt to see a UI for it in the IDE)
 * Zoomicon.Generics
 * Zoomicon.Cache
 
