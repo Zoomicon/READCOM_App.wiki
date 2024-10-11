@@ -14,6 +14,7 @@ need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the pro
 need to install via "Boss" package manager (you can use "Boss-Experts" from GetIt to see a UI for it in the IDE)
 * Zoomicon.Generics
 * Zoomicon.Cache
+
 see [boss.json](https://github.com/Zoomicon/READCOM_App/blob/master/boss.json)
 
 ## Subrepositories
