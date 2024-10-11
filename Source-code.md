@@ -6,8 +6,8 @@ If you plan to contribute, then make a fork of this repository (ideally on GitHu
 
 ### GetIt Packages
 need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the project the (appropriate for your Delphi version) packages:
-* [TFrameStand](https://getitnow.embarcadero.com/tframestand/) 
-* [SVGIconImageList](hhttps://getitnow.embarcadero.com/svgiconimagelist-vcl-and-fmx/)
+* [TFrameStand](https://getitnow.embarcadero.com/tframestand/)
+* [SVGIconImageList](https://getitnow.embarcadero.com/svgiconimagelist-vcl-and-fmx/)
 * [CodeSite Express](https://getitnow.embarcadero.com/codesite-express/)
 
 ### Boss Packages
