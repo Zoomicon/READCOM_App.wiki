@@ -13,7 +13,6 @@ need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the pro
 ### Boss Packages
 need to install via [Boss Package Manager](https://github.com/HashLoad/boss/releases/latest) (you can use [Boss Experts](https://getitnow.embarcadero.com/boss-experts/) from GetIt to see a UI for it in the IDE)
 * [Zoomicon.Generics.Delphi](https://github.com/Zoomicon/Zoomicon.Generics.Delphi)
-* [Zoomicon.Cache.Delphi](https://github.com/Zoomicon/Zoomicon.Cache.Delphi)
 
 see [boss.json](https://github.com/Zoomicon/READCOM_App/blob/master/boss.json)
 
