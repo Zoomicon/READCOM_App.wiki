@@ -4,6 +4,14 @@ If you plan to contribute, then make a fork of this repository (ideally on GitHu
 
 ## Dependencies
 
+### Design Packages
+need to select all [or one by one], right-click and install at Projects tool window):
+* Zoomicon.Zooming.FMX
+* Zoomicon.Introspection.FMX
+* Zoomicon.Manipulation.FMX
+* Zoomicon.Text.FMX
+* Zoomicon.Media.FMX
+
 ### GetIt Packages
 need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the project the (appropriate for your Delphi version) packages:
 * [TFrameStand](https://getitnow.embarcadero.com/tframestand/)
