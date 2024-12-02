@@ -4,14 +4,6 @@ If you plan to contribute, then make a fork of this repository (ideally on GitHu
 
 ## Dependencies
 
-### Design Packages
-need to select all [or one by one], right-click and install at Projects tool window):
-* Zoomicon.Zooming.FMX
-* Zoomicon.Introspection.FMX
-* Zoomicon.Manipulation.FMX
-* Zoomicon.Text.FMX
-* Zoomicon.Media.FMX
-
 ### GetIt Packages
 need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the project the (appropriate for your Delphi version) packages:
 * [TFrameStand](https://getitnow.embarcadero.com/tframestand/)
@@ -21,8 +13,18 @@ need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the pro
 ### Boss Packages
 need to install via [Boss Package Manager](https://github.com/HashLoad/boss/releases/latest) (you can use [Boss Experts](https://getitnow.embarcadero.com/boss-experts/) from GetIt to see a UI for it in the IDE)
 * [Zoomicon.Generics.Delphi](https://github.com/Zoomicon/Zoomicon.Generics.Delphi)
+* [Zoomicon.Helpers.RTL.Delphi](https://github.com/Zoomicon/Zoomicon.Helpers.RTL.Delphi)
+* [Zoomicon.Helpers.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Helpers.FMX.Delphi)
 
 see [boss.json](https://github.com/Zoomicon/READCOM_App/blob/master/boss.json)
+
+### Design Packages
+need to select all [or one by one], right-click and install at Projects tool window):
+* Zoomicon.Zooming.FMX
+* Zoomicon.Introspection.FMX
+* Zoomicon.Manipulation.FMX
+* Zoomicon.Text.FMX
+* Zoomicon.Media.FMX
 
 ## Subrepositories
 at 3rdPartyLib folder there are some Git subrepositories that you may also need to pull in. If you use a client like TortoiseGit, then right click each of those folders and do a Sync/Pull
