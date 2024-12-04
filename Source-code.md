@@ -15,8 +15,9 @@ need to install via [Boss Package Manager](https://github.com/HashLoad/boss/rele
 * [Zoomicon.Generics.Delphi](https://github.com/Zoomicon/Zoomicon.Generics.Delphi)
 * [Zoomicon.Helpers.RTL.Delphi](https://github.com/Zoomicon/Zoomicon.Helpers.RTL.Delphi)
 * [Zoomicon.Helpers.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Helpers.FMX.Delphi)
-* [Zoomicon.ZUI.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.ZUI.FMX.Delphi)
 * [Zoomicon.Introspection.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Introspection.FMX.Delphi)
+* [Zoomicon.ZUI.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.ZUI.FMX.Delphi)
+* [Zoomicon.Manipulation.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Manipulation.FMX.Delphi)
 
 see [boss.json](https://github.com/Zoomicon/READCOM_App/blob/master/boss.json)
 
