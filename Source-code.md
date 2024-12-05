@@ -18,6 +18,8 @@ need to install via [Boss Package Manager](https://github.com/HashLoad/boss/rele
 * [Zoomicon.Introspection.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Introspection.FMX.Delphi)
 * [Zoomicon.ZUI.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.ZUI.FMX.Delphi)
 * [Zoomicon.Manipulation.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Manipulation.FMX.Delphi)
+* [Zoomicon.Media.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Media.FMX.Delphi)
+
 
 see [boss.json](https://github.com/Zoomicon/READCOM_App/blob/master/boss.json)
 
