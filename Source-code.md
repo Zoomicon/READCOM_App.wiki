@@ -16,20 +16,16 @@ need to install via [Boss Package Manager](https://github.com/HashLoad/boss/rele
 * [Zoomicon.Helpers.RTL.Delphi](https://github.com/Zoomicon/Zoomicon.Helpers.RTL.Delphi)
 * [Zoomicon.Helpers.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Helpers.FMX.Delphi)
 * [Zoomicon.Introspection.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Introspection.FMX.Delphi)
-* [Zoomicon.ZUI.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.ZUI.FMX.Delphi)
 * [Zoomicon.Manipulation.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Manipulation.FMX.Delphi)
 * [Zoomicon.Media.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Media.FMX.Delphi)
-
+* [Zoomicon.ZUI.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.ZUI.FMX.Delphi)
 
 see [boss.json](https://github.com/Zoomicon/READCOM_App/blob/master/boss.json)
 
 ### Design Packages
 need to select all [or one by one], right-click and install at Projects tool window):
-* Zoomicon.Zooming.FMX
-* Zoomicon.Introspection.FMX
-* Zoomicon.Manipulation.FMX
+(will also need to install the BOSS packages if BOSS doesn't install them as design packages)
 * Zoomicon.Text.FMX
-* Zoomicon.Media.FMX
 
 ## Subrepositories
 at 3rdPartyLib folder there are some Git subrepositories that you may also need to pull in. If you use a client like TortoiseGit, then right click each of those folders and do a Sync/Pull
