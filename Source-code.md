@@ -22,6 +22,8 @@ need to install via [Boss Package Manager](https://github.com/HashLoad/boss/rele
 
 see [boss.json](https://github.com/Zoomicon/READCOM_App/blob/master/boss.json)
 
+Note: at Build/Compiler/Search path/All configurations - All platforms, using relative search paths to respective Boss cache folders (see App/modules folder)
+
 ### Design Packages
 need to select all [or one by one], right-click and install at Projects tool window):
 * Zoomicon.Text.FMX
