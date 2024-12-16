@@ -1,3 +1,17 @@
+## Mouse
+
++ in Story mode:
+
+* Left-click: TextStoryItem editor input focus (if editable), StoryItem URLaction (if any)
+* Right-click: TextStoryItem editor context menu (Cut/Copy/Paste/Select All)
+
++ in Edit mode:
+
+* Left-click: Place area selector at child StoryItem bounds
+* Right-click: Activate child StoryItem, else Show StoryItem Options 
+
+##Keyboard
+
 Key assignments since version 0.7.4:
 
 * ESC: Go to ParentStoryItem
