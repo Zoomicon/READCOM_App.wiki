@@ -1,7 +1,7 @@
 ## Mouse
 
 * in Story mode:
- * Left-click: TextStoryItem editor input focus (if editable), StoryItem URLaction (if any)
+  * Left-click: TextStoryItem editor input focus (if editable), StoryItem URLaction (if any)
   * Right-click: TextStoryItem editor context menu (Cut/Copy/Paste/Select All)
 
 * in Edit mode:
