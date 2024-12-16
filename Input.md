@@ -10,7 +10,7 @@
 * Left-click: Place area selector at child StoryItem bounds
 * Right-click: Activate child StoryItem, else Show StoryItem Options 
 
-##Keyboard
+## Keyboard
 
 Key assignments since version 0.7.4:
 
