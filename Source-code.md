@@ -22,9 +22,9 @@ need to install via [Boss Package Manager](https://github.com/HashLoad/boss/rele
 
 see [boss.json](https://github.com/Zoomicon/READCOM_App/blob/master/boss.json)
 
-Note: at Build/Compiler/Search path/All configurations - All platforms, using relative search paths to respective Boss cache folders (see App/modules folder)
-
-Note: Will need to manually install the BOSS packages (see modules subfolder that it creates) if BOSS doesn't install them as design packages
+Notes:
+* at Build/Compiler/Search path/All configurations - All platforms, using relative search paths to respective Boss cache folders (see App/modules folder)
+* will need to manually install the BOSS packages (see modules subfolder that it creates) if BOSS doesn't install them as design packages
 
 ## Subrepositories
 at 3rdPartyLib folder there are some Git subrepositories that you may also need to pull in. If you use a client like TortoiseGit, then right click each of those folders and do a Sync/Pull
