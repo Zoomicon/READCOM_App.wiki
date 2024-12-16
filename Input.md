@@ -10,7 +10,7 @@
 
 ## Keyboard
 
-Key assignments since version 0.7.4:
+Key assignments (since version 0.7.4):
 
 * ESC: Go to ParentStoryItem
 * Shift+ESC: Go to RootStoryItem
