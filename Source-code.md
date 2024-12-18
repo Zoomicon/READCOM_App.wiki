@@ -5,13 +5,13 @@ If you plan to contribute, then make a fork of this repository (ideally on GitHu
 ## Dependencies
 
 ### GetIt Packages
-need to install via "Tools/GetIt Package Manager" in Delphi IDE to build the project the (appropriate for your Delphi version) packages:
+need to install via "Tools/GetIt Package Manager" in Delphi IDE:
 * [TFrameStand](https://getitnow.embarcadero.com/tframestand/)
 * [SVGIconImageList](https://getitnow.embarcadero.com/svgiconimagelist-vcl-and-fmx/)
 * [CodeSite Express](https://getitnow.embarcadero.com/codesite-express/)
 
 ### Boss Packages
-need to install via [Boss Package Manager](https://github.com/HashLoad/boss/releases/latest) (you can use [Boss Experts](https://getitnow.embarcadero.com/boss-experts/) from GetIt to see a UI for it in the IDE)
+need to install via [Boss Package Manager](https://github.com/HashLoad/boss/releases/latest) (and/oryou can use [Boss Experts](https://getitnow.embarcadero.com/boss-experts/) from GetIt to see a UI for it in the IDE)
 * [Zoomicon.Generics.Delphi](https://github.com/Zoomicon/Zoomicon.Generics.Delphi)
 * [Zoomicon.Helpers.RTL.Delphi](https://github.com/Zoomicon/Zoomicon.Helpers.RTL.Delphi)
 * [Zoomicon.Helpers.FMX.Delphi](https://github.com/Zoomicon/Zoomicon.Helpers.FMX.Delphi)
