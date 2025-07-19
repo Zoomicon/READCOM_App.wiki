@@ -19,7 +19,7 @@ Upon activation of StoryItem that is a StoryPoint, the display gets zoomed to th
 There exist different kinds of StoryItems:
 * An ImageStoryItem can be used to group other StoryItems and to (optionally) display a (background or main) image (either a bitmap - JPEG, PNG, WEBP - or a vector - SVG - one) underneath. Can also show animated "images" (Lottie, Animated GIF, Animated WebP)
 * A TextStoryItem can display text (with word-wrap and autosizing to fit) with a specific style and alignment.
-* An AudioStoryItem is only visible in Edit mode as an icon and in non-Edit mode is hidden but audible when user clicks its parent StoryItem, or when its parent is a StoryPoint and gets activated (visited during the story flow)
+* An AudioStoryItem is only visible in Edit mode as an icon and in non-Edit mode is hidden but audible when user clicks its parent StoryItem, or when its parent is a StoryPoint and gets activated (visited during the story flow).
 
 Parameters of a StoryItem can be edited via a StoryItemOptions popup panel, with common options shared by all StoryItem types. 
 * Can set a StoryItem as the HomeStoryItem (the first StoryItem zoomed to on Story Loading)
@@ -33,6 +33,7 @@ Parameters of a StoryItem can be edited via a StoryItemOptions popup panel, with
 
 Each StoryItem type has in addition its own specific options:
 * ImageStoryItemOptions allows capturing an image (currently only on mobile platforms)
+* AudioStoryItemOptions (not yet implemented) will allow setting audio-related options like looping
 * TextStoryItemOptions allows one to align the text (leading/center/trailing) and to set Bold/Italic/Underline/Strikeout font style
 
 Other actions a user can do is to hide all buttons (using the top-left “sandwich” button), to change theme (light/dark), to autoplay the Story using a Timer (currently progresses to Next StoryPoint every 8sec) and to see more information, credits and help (pointing to the app’s wiki) from the About box.
