@@ -28,6 +28,7 @@ Parameters of a StoryItem can be edited via a StoryItemOptions popup panel, with
 * Can set as an Unanchored (Moveable) item. All StoryItems are anchored by default
 * Can set a Tag, used to match Moveables to Anchored (Target) StoryItems when they share the same Tag. To proceed to next StoryPoint one has to match Tagged Moveable StoryItems to their Anchored/Target counterparts
 * Can set an Action URL that allows navigating to a webpage in the system’s default browser, or loading a remote story (if URL string ends in “.readcom”)
+* Can set a FactoryCapacity (decreasing), resulting in clone of the StoryItem being produced (and left behind to do the role of the Factory) when dragged.
 * Can load content (from a file) or (replace) a whole StoryItem and its children (a subtree of the story) or store it as a template to a .readcom file for reuse
 
 Each StoryItem type has in addition its own specific options:
