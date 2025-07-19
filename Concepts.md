@@ -26,9 +26,9 @@ Parameters of a StoryItem can be edited via a StoryItemOptions popup panel, with
 * Can set as a StoryPoint (note that HomeStoryItem is optionally a StoryPoint, if it’s not it’s only shown once, e.g. for instructions and not shown again if user loops the Story after reaching its ending StoryPoint)
 * Can set as a Snapping container, centering any item that is dropped on it
 * Can set as an Unanchored (Moveable) item. All StoryItems are anchored by default
-* Can set a Tag, used to match Moveables to Anchored (Target) StoryItems when they share the same Tag. To proceed to next StoryPoint one has to match Tagged Moveable StoryItems to their Anchored/Target counterparts
+* Can set a Tag, used to match Moveables to Anchored (Target) StoryItems when they share the same Tag. To proceed to next StoryPoint one has to match Tagged Moveable StoryItems to their Anchored/Target counterparts.
 * Can set an Action URL that allows navigating to a webpage in the system’s default browser, or loading a remote story (if URL string ends in “.readcom”)
-* Can set a FactoryCapacity (decreasing), resulting in clone of the StoryItem being produced (and left behind to do the role of the Factory) when dragged.
+* Can set a FactoryCapacity (decreasing), resulting in a moveable clone of the StoryItem being produced (and left behind to do the role of the Factory) when dragged. StoryItems with (FactoryCount > 0) aren't counted in tags matching, plus when they reach (FactoryCapacity = 0) the clone that is left behind (which is no more a factory since it depleted its capacity) if is Non-Moveable (anchored) will get its Tag removed.
 * Can load content (from a file) or (replace) a whole StoryItem and its children (a subtree of the story) or store it as a template to a .readcom file for reuse
 
 Each StoryItem type has in addition its own specific options:
